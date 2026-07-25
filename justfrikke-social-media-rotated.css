@@ -1,0 +1,566 @@
+:root {
+  --font-family-var: "Roboto-Bold", Helvetica, sans-serif;
+  --border-var: 1px solid rgba(0, 0, 0, 0);
+  --padding-block-inline-var: 5px 5px;
+  --margin-top-left-bottom-right-var: 5px 5px 5px 5px;
+}
+
+@font-face {
+  font-family: var(--font-family-var);
+  src: local("Roboto/Roboto-Bold.woff2") url("Roboto/Roboto-Bold.woff2")
+    format("woff2");
+  font-weight: normal, bold;
+  font-style: normal;
+  font-display: swap;
+  font-variant: normal;
+}
+
+* {
+  font-family: var(--font-family-var);
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  background: rgba(0, 0, 0, 0);
+  width: 100vw;
+  height: 100vh;
+  object-fit: cover;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  align-content: center;
+  justify-items: center;
+  justify-content: center;
+  border: none;
+  padding: 0;
+  margin: 0;
+}
+
+body {
+  -webkit-user-select: none;
+  user-select: none;
+  cursor: default;
+  pointer-events: none;
+}
+
+body::-webkit-scrollbar {
+  display: none;
+}
+
+.main-container {
+  background: rgba(0, 0, 0, 0);
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  object-fit: cover;
+  display: flex;
+  align-items: center;
+  align-content: center;
+  justify-items: center;
+  justify-content: center;
+  border: none;
+  padding: 0px 0px;
+  margin: 0px 0px 0px 0px;
+  -webkit-user-select: none;
+  user-select: none;
+  cursor: default;
+  pointer-events: none;
+}
+
+.discord-img-background-h-one-container {
+  background: rgba(0, 0, 0, 0);
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 1600px;
+  height: 650px;
+  display: flex;
+  align-items: center;
+  align-content: center;
+  justify-items: center;
+  justify-content: center;
+  justify-content: space-around;
+  border: var(--border-var);
+  padding: var(--padding-block-inline-var);
+  margin: var(--margin-top-left-bottom-right-var);
+  z-index: 2;
+  -webkit-user-select: none;
+  user-select: none;
+  cursor: default;
+  pointer-events: none;
+}
+
+.discord-img-background-container {
+  background: rgba(0, 0, 0, 0);
+  width: 560px;
+  height: 560px;
+  aspect-ratio: auto 1 / 1;
+  object-fit: cover;
+  display: flex;
+  align-items: center;
+  align-content: center;
+  justify-items: center;
+  justify-content: center;
+  border: var(--border-var);
+  padding: var(--padding-block-inline-var);
+  margin: var(--margin-top-left-bottom-right-var);
+  z-index: 1;
+  -webkit-user-select: none;
+  user-select: none;
+  cursor: default;
+  pointer-events: none;
+}
+
+.discord-background-container {
+  background: linear-gradient(
+    45deg,
+    rgb(0, 247, 255) 25%,
+    rgb(119, 0, 255) 75%
+  );
+  filter: drop-shadow(0 0 2.5px rgba(0, 0, 0, 0.25))
+    drop-shadow(0 0 10px rgba(119, 0, 255, 0.8))
+    drop-shadow(0 0 10px rgba(0, 247, 255, 0.8))
+    drop-shadow(0 0 5px rgba(255, 255, 255, 0.5));
+  width: 540px;
+  height: 540px;
+  aspect-ratio: auto 1 / 1;
+  object-fit: cover;
+  display: flex;
+  align-items: center;
+  align-content: center;
+  justify-items: center;
+  justify-content: center;
+  border: 1px solid rgb(0, 0, 0);
+  border-radius: 50%;
+  padding: 0px 0px;
+  margin: 2.7px 2.7px 2.7px 2.7px;
+  -webkit-user-select: none;
+  user-select: none;
+  cursor: default;
+  pointer-events: none;
+}
+
+.discord-img {
+  background: rgba(0, 0, 0, 0);
+  filter: grayscale(1%) brightness(100%) blur(0.5px) contrast(105%)
+    drop-shadow(0 0 10px rgba(0, 0, 0, 0.5));
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+  width: 520px;
+  height: 520px;
+  aspect-ratio: auto 1 / 1;
+  object-fit: cover;
+  display: flex;
+  align-items: center;
+  align-content: center;
+  justify-items: center;
+  justify-content: center;
+  border: var(--border-var);
+  border-radius: 50%;
+  padding: 0px 0px;
+  margin: 2.6px 2.6px 2.6px 2.6px;
+  -webkit-user-select: none;
+  user-select: none;
+  cursor: default;
+  pointer-events: none;
+}
+
+.discord-img[alt="Discord: JustFrikke - Community"] {
+  background: rgba(0, 0, 0, 0);
+  display: flex;
+  align-items: center;
+  align-content: center;
+  justify-items: center;
+  justify-content: center;
+  text-align: center;
+  font-size: 0px;
+  color: rgba(0, 0, 0, 0);
+  text-decoration: none;
+}
+
+.discord-h-one-container {
+  background: rgba(0, 0, 0, 0);
+  width: 920px;
+  height: 170px;
+  aspect-ratio: auto 1 / 1;
+  object-fit: cover;
+  display: flex;
+  align-items: center;
+  align-content: center;
+  justify-items: center;
+  justify-content: center;
+  border: var(--border-var);
+  padding: var(--padding-block-inline-var);
+  margin: var(--margin-top-left-bottom-right-var);
+  z-index: 0;
+  -webkit-user-select: none;
+  user-select: none;
+  cursor: default;
+  pointer-events: none;
+}
+
+.discord-title-h-one {
+  background: rgba(0, 0, 0, 0);
+  filter: drop-shadow(0 0 2.5px rgba(0, 0, 0, 0.25))
+    drop-shadow(0 0 10px rgba(119, 0, 255, 0.8))
+    drop-shadow(0 0 10px rgba(0, 247, 255, 0.8))
+    drop-shadow(0 0 5px rgba(255, 255, 255, 0.5));
+  overflow: hidden;
+  width: 900px;
+  height: 150px;
+  aspect-ratio: auto 1 / 1;
+  object-fit: cover;
+  display: flex;
+  align-items: center;
+  align-content: center;
+  justify-items: center;
+  justify-content: center;
+  border: var(--border-var);
+  padding: var(--padding-block-inline-var);
+  margin: var(--margin-top-left-bottom-right-var);
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  text-align: center;
+  font-size: 70px;
+  color: rgb(255, 255, 255);
+  text-shadow: 1px 1px 1px rgb(0, 0, 0);
+  text-decoration: none;
+  -webkit-user-select: none;
+  user-select: none;
+  cursor: default;
+  pointer-events: none;
+}
+
+.tik-tok-img-background-h-one-container {
+  background: rgba(0, 0, 0, 0);
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 1600px;
+  height: 650px;
+  display: flex;
+  align-items: center;
+  align-content: center;
+  justify-items: center;
+  justify-content: center;
+  justify-content: space-around;
+  border: var(--border-var);
+  padding: var(--padding-block-inline-var);
+  margin: var(--margin-top-left-bottom-right-var);
+  z-index: 1;
+  -webkit-user-select: none;
+  user-select: none;
+  cursor: default;
+  pointer-events: none;
+}
+
+.tik-tok-img-background-container {
+  background: rgba(0, 0, 0, 0);
+  width: 560px;
+  height: 560px;
+  aspect-ratio: auto 1 / 1;
+  object-fit: cover;
+  display: flex;
+  align-items: center;
+  align-content: center;
+  justify-items: center;
+  justify-content: center;
+  border: var(--border-var);
+  padding: var(--padding-block-inline-var);
+  margin: var(--margin-top-left-bottom-right-var);
+  z-index: 2;
+  -webkit-user-select: none;
+  user-select: none;
+  cursor: default;
+  pointer-events: none;
+}
+
+.tik-tok-background-container {
+  background: linear-gradient(
+    45deg,
+    rgb(0, 247, 255) 25%,
+    rgb(119, 0, 255) 75%
+  );
+  filter: drop-shadow(0 0 2.5px rgba(0, 0, 0, 0.25))
+    drop-shadow(0 0 10px rgba(119, 0, 255, 0.8))
+    drop-shadow(0 0 10px rgba(0, 247, 255, 0.8))
+    drop-shadow(0 0 5px rgba(255, 255, 255, 0.5));
+  width: 540px;
+  height: 540px;
+  aspect-ratio: auto 1 / 1;
+  object-fit: cover;
+  display: flex;
+  align-items: center;
+  align-content: center;
+  justify-items: center;
+  justify-content: center;
+  border: 1px solid rgb(0, 0, 0);
+  border-radius: 50%;
+  padding: 0px 0px;
+  margin: 2.7px 2.7px 2.7px 2.7px;
+  -webkit-user-select: none;
+  user-select: none;
+  cursor: default;
+  pointer-events: none;
+}
+
+.tik-tok-img {
+  background: rgba(0, 0, 0, 0);
+  filter: grayscale(1%) brightness(100%) blur(0.5px) contrast(105%)
+    drop-shadow(0 0 10px rgba(0, 0, 0, 0.5));
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+  width: 520px;
+  height: 520px;
+  aspect-ratio: auto 1 / 1;
+  object-fit: cover;
+  display: flex;
+  align-items: center;
+  align-content: center;
+  justify-items: center;
+  justify-content: center;
+  border: var(--border-var);
+  border-radius: 50%;
+  padding: 0px 0px;
+  margin: 2.6px 2.6px 2.6px 2.6px;
+  -webkit-user-select: none;
+  user-select: none;
+  cursor: default;
+  pointer-events: none;
+}
+
+.tik-tok-img[alt="tiktok: justfrikke"] {
+  background: rgba(0, 0, 0, 0);
+  display: flex;
+  align-items: center;
+  align-content: center;
+  justify-items: center;
+  justify-content: center;
+  text-align: center;
+  font-size: 0px;
+  color: rgba(0, 0, 0, 0);
+  text-decoration: none;
+}
+
+.tik-tok-h-one-container {
+  background: rgba(0, 0, 0, 0);
+  width: 920px;
+  height: 170px;
+  aspect-ratio: auto 1 / 1;
+  object-fit: cover;
+  display: flex;
+  align-items: center;
+  align-content: center;
+  justify-items: center;
+  justify-content: center;
+  border: var(--border-var);
+  padding: var(--padding-block-inline-var);
+  margin: var(--margin-top-left-bottom-right-var);
+  z-index: 0;
+  -webkit-user-select: none;
+  user-select: none;
+  cursor: default;
+  pointer-events: none;
+}
+
+.tik-tok-title-h-one {
+  background: rgba(0, 0, 0, 0);
+  filter: drop-shadow(0 0 2.5px rgba(0, 0, 0, 0.25))
+    drop-shadow(0 0 10px rgba(119, 0, 255, 0.8))
+    drop-shadow(0 0 10px rgba(0, 247, 255, 0.8))
+    drop-shadow(0 0 5px rgba(255, 255, 255, 0.5));
+  overflow: hidden;
+  width: 900px;
+  height: 150px;
+  aspect-ratio: auto 1 / 1;
+  object-fit: cover;
+  display: flex;
+  align-items: center;
+  align-content: center;
+  justify-items: center;
+  justify-content: center;
+  border: var(--border-var);
+  padding: var(--padding-block-inline-var);
+  margin: var(--margin-top-left-bottom-right-var);
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  text-align: center;
+  font-size: 70px;
+  color: rgb(255, 255, 255);
+  text-shadow: 1px 1px 1px rgb(0, 0, 0);
+  text-decoration: none;
+  -webkit-user-select: none;
+  user-select: none;
+  cursor: default;
+  pointer-events: none;
+}
+
+.instagram-img-background-h-one-container {
+  background: rgba(0, 0, 0, 0);
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 1600px;
+  height: 650px;
+  display: flex;
+  align-items: center;
+  align-content: center;
+  justify-items: center;
+  justify-content: center;
+  justify-content: space-around;
+  border: var(--border-var);
+  padding: var(--padding-block-inline-var);
+  margin: var(--margin-top-left-bottom-right-var);
+  z-index: 0;
+  -webkit-user-select: none;
+  user-select: none;
+  cursor: default;
+  pointer-events: none;
+}
+
+.instagram-img-background-container {
+  background: rgba(0, 0, 0, 0);
+  width: 560px;
+  height: 560px;
+  aspect-ratio: auto 1 / 1;
+  object-fit: cover;
+  display: flex;
+  align-items: center;
+  align-content: center;
+  justify-items: center;
+  justify-content: center;
+  border: var(--border-var);
+  padding: var(--padding-block-inline-var);
+  margin: var(--margin-top-left-bottom-right-var);
+  z-index: 1;
+  -webkit-user-select: none;
+  user-select: none;
+  cursor: default;
+  pointer-events: none;
+}
+
+.instagram-background-container {
+  background: linear-gradient(
+    45deg,
+    rgb(0, 247, 255) 25%,
+    rgb(119, 0, 255) 75%
+  );
+  filter: drop-shadow(0 0 2.5px rgba(0, 0, 0, 0.25))
+    drop-shadow(0 0 10px rgba(119, 0, 255, 0.8))
+    drop-shadow(0 0 10px rgba(0, 247, 255, 0.8))
+    drop-shadow(0 0 5px rgba(255, 255, 255, 0.5));
+  width: 540px;
+  height: 540px;
+  aspect-ratio: auto 1 / 1;
+  object-fit: cover;
+  display: flex;
+  align-items: center;
+  align-content: center;
+  justify-items: center;
+  justify-content: center;
+  border: 1px solid rgb(0, 0, 0);
+  border-radius: 50%;
+  padding: 0px 0px;
+  margin: 2.7px 2.7px 2.7px 2.7px;
+  -webkit-user-select: none;
+  user-select: none;
+  cursor: default;
+  pointer-events: none;
+}
+
+.instagram-img {
+  background: rgba(0, 0, 0, 0);
+  filter: grayscale(1%) brightness(100%) blur(0.5px) contrast(105%)
+    drop-shadow(0 0 10px rgba(0, 0, 0, 0.5));
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+  width: 520px;
+  height: 520px;
+  aspect-ratio: auto 1 / 1;
+  object-fit: cover;
+  display: flex;
+  align-items: center;
+  align-content: center;
+  justify-items: center;
+  justify-content: center;
+  border: var(--border-var);
+  border-radius: 50%;
+  padding: 0px 0px;
+  margin: 2.6px 2.6px 2.6px 2.6px;
+  -webkit-user-select: none;
+  user-select: none;
+  cursor: default;
+  pointer-events: none;
+}
+
+.instagram-img[alt="instagram: justfrikke"] {
+  background: rgba(0, 0, 0, 0);
+  display: flex;
+  align-items: center;
+  align-content: center;
+  justify-items: center;
+  justify-content: center;
+  text-align: center;
+  font-size: 0px;
+  color: rgba(0, 0, 0, 0);
+  text-decoration: none;
+}
+
+.instagram-h-one-container {
+  background: rgba(0, 0, 0, 0);
+  width: 920px;
+  height: 170px;
+  aspect-ratio: auto 1 / 1;
+  object-fit: cover;
+  display: flex;
+  align-items: center;
+  align-content: center;
+  justify-items: center;
+  justify-content: center;
+  border: var(--border-var);
+  padding: var(--padding-block-inline-var);
+  margin: var(--margin-top-left-bottom-right-var);
+  z-index: 0;
+  -webkit-user-select: none;
+  user-select: none;
+  cursor: default;
+  pointer-events: none;
+}
+
+.instagram-h-one {
+  background: rgba(0, 0, 0, 0);
+  filter: drop-shadow(0 0 2.5px rgba(0, 0, 0, 0.25))
+    drop-shadow(0 0 10px rgba(119, 0, 255, 0.8))
+    drop-shadow(0 0 10px rgba(0, 247, 255, 0.8))
+    drop-shadow(0 0 5px rgba(255, 255, 255, 0.5));
+  overflow: hidden;
+  width: 900px;
+  height: 150px;
+  aspect-ratio: auto 1 / 1;
+  object-fit: cover;
+  display: flex;
+  align-items: center;
+  align-content: center;
+  justify-items: center;
+  justify-content: center;
+  border: var(--border-var);
+  padding: var(--padding-block-inline-var);
+  margin: var(--margin-top-left-bottom-right-var);
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  text-align: center;
+  font-size: 70px;
+  color: rgb(255, 255, 255);
+  text-shadow: 1px 1px 1px rgb(0, 0, 0);
+  text-decoration: none;
+  -webkit-user-select: none;
+  user-select: none;
+  cursor: default;
+  pointer-events: none;
+}
